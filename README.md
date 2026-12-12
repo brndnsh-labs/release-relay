@@ -19,7 +19,7 @@ The current implementation includes:
 
 ## Development
 
-Prerequisites are Node.js 24 or newer, pnpm 10, git, and an authenticated `gh` CLI for tracker operations.
+Prerequisites are Node.js 26 or newer, pnpm 10, git, and an authenticated `gh` CLI for tracker operations.
 
 ```sh
 pnpm install
