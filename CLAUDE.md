@@ -18,7 +18,7 @@ pnpm format      # apply Biome formatting
 cycle check      # verify rendered workflow files have not drifted
 ```
 
-Node.js 24 or newer and pnpm 10 are required.
+Node.js 26 or newer and pnpm 10 are required.
 
 ## Current repository shape
 

@@ -12,8 +12,8 @@ importers:
         specifier: 2.5.10
         version: 2.5.10
       '@types/node':
-        specifier: 24.13.3
-        version: 24.13.3
+        specifier: 26.6.12
+        version: 26.6.12
       typescript:
         specifier: 7.0.2
         version: 7.0.2
@@ -28,8 +28,8 @@ importers:
         version: link:../core
     devDependencies:
       '@types/node':
-        specifier: 24.13.3
-        version: 24.13.3
+        specifier: 26.6.12
+        version: 26.6.12
       typescript:
         specifier: 7.0.2
         version: 7.0.2
@@ -37,8 +37,8 @@ importers:
   packages/core:
     devDependencies:
       '@types/node':
-        specifier: 24.13.3
-        version: 24.13.3
+        specifier: 26.6.12
+        version: 26.6.12
       typescript:
         specifier: 7.0.2
         version: 7.0.2
@@ -46,8 +46,8 @@ importers:
   packages/coverage-oracle:
     devDependencies:
       '@types/node':
-        specifier: 24.13.3
-        version: 24.13.3
+        specifier: 26.6.12
+        version: 26.6.12
       typescript:
         specifier: 7.0.2
         version: 7.0.2
@@ -62,8 +62,8 @@ importers:
         version: link:../core
     devDependencies:
       '@types/node':
-        specifier: 24.13.3
-        version: 24.13.3
+        specifier: 26.6.12
+        version: 26.6.12
       typescript:
         specifier: 7.0.2
         version: 7.0.2
@@ -75,8 +75,8 @@ importers:
         version: link:../core
     devDependencies:
       '@types/node':
-        specifier: 24.13.3
-        version: 24.13.3
+        specifier: 26.6.12
+        version: 26.6.12
       typescript:
         specifier: 7.0.2
         version: 7.0.2
@@ -91,8 +91,8 @@ importers:
         version: 7.5.0
     devDependencies:
       '@types/node':
-        specifier: 24.13.3
-        version: 24.13.3
+        specifier: 26.6.12
+        version: 26.6.12
       typescript:
         specifier: 7.0.2
         version: 7.0.2
@@ -104,11 +104,11 @@ importers:
         version: link:../core
       stripe:
         specifier: ^22.5.0
-        version: 22.5.0(@types/node@24.13.3)
+        version: 22.5.0(@types/node@26.6.12)
     devDependencies:
       '@types/node':
-        specifier: 24.13.3
-        version: 24.13.3
+        specifier: 26.6.12
+        version: 26.6.12
       typescript:
         specifier: 7.0.2
         version: 7.0.2
@@ -120,8 +120,8 @@ importers:
         version: 0.117.1
     devDependencies:
       '@types/node':
-        specifier: 24.13.3
-        version: 24.13.3
+        specifier: 26.6.12
+        version: 26.6.12
       typescript:
         specifier: 7.0.2
         version: 7.0.2
@@ -133,8 +133,8 @@ importers:
         version: 0.117.1
     devDependencies:
       '@types/node':
-        specifier: 24.13.3
-        version: 24.13.3
+        specifier: 26.6.12
+        version: 26.6.12
       typescript:
         specifier: 7.0.2
         version: 7.0.2
@@ -146,8 +146,8 @@ importers:
         version: 22.0.1
     devDependencies:
       '@types/node':
-        specifier: 24.13.3
-        version: 24.13.3
+        specifier: 26.6.12
+        version: 26.6.12
       typescript:
         specifier: 7.0.2
         version: 7.0.2
@@ -159,8 +159,8 @@ importers:
         version: 22.0.1
     devDependencies:
       '@types/node':
-        specifier: 24.13.3
-        version: 24.13.3
+        specifier: 26.6.12
+        version: 26.6.12
       typescript:
         specifier: 7.0.2
         version: 7.0.2
@@ -172,8 +172,8 @@ importers:
         version: 22.0.1
     devDependencies:
       '@types/node':
-        specifier: 24.13.3
-        version: 24.13.3
+        specifier: 26.6.12
+        version: 26.6.12
       typescript:
         specifier: 7.0.2
         version: 7.0.2
@@ -181,8 +181,8 @@ importers:
   scenarios/atomic/http-base-plus-path:
     devDependencies:
       '@types/node':
-        specifier: 24.13.3
-        version: 24.13.3
+        specifier: 26.6.12
+        version: 26.6.12
       typescript:
         specifier: 7.0.2
         version: 7.0.2
@@ -190,8 +190,8 @@ importers:
   scenarios/atomic/http-full-url:
     devDependencies:
       '@types/node':
-        specifier: 24.13.3
-        version: 24.13.3
+        specifier: 26.6.12
+        version: 26.6.12
       typescript:
         specifier: 7.0.2
         version: 7.0.2
@@ -199,8 +199,8 @@ importers:
   scenarios/atomic/http-narrow-wrapper:
     devDependencies:
       '@types/node':
-        specifier: 24.13.3
-        version: 24.13.3
+        specifier: 26.6.12
+        version: 26.6.12
       typescript:
         specifier: 7.0.2
         version: 7.0.2
@@ -208,8 +208,8 @@ importers:
   scenarios/atomic/http-template-literal:
     devDependencies:
       '@types/node':
-        specifier: 24.13.3
-        version: 24.13.3
+        specifier: 26.6.12
+        version: 26.6.12
       typescript:
         specifier: 7.0.2
         version: 7.0.2
@@ -221,8 +221,8 @@ importers:
         version: 7.5.0
     devDependencies:
       '@types/node':
-        specifier: 24.13.3
-        version: 24.13.3
+        specifier: 26.6.12
+        version: 26.6.12
       typescript:
         specifier: 7.0.2
         version: 7.0.2
@@ -234,8 +234,8 @@ importers:
         version: 7.5.0
     devDependencies:
       '@types/node':
-        specifier: 24.13.3
-        version: 24.13.3
+        specifier: 26.6.12
+        version: 26.6.12
       typescript:
         specifier: 7.0.2
         version: 7.0.2
@@ -247,8 +247,8 @@ importers:
         version: 9.13.0
     devDependencies:
       '@types/node':
-        specifier: 24.13.3
-        version: 24.13.3
+        specifier: 26.6.12
+        version: 26.6.12
       typescript:
         specifier: 7.0.2
         version: 7.0.2
@@ -257,11 +257,11 @@ importers:
     dependencies:
       stripe:
         specifier: ^22.5.0
-        version: 22.5.0(@types/node@24.13.3)
+        version: 22.5.0(@types/node@26.6.12)
     devDependencies:
       '@types/node':
-        specifier: 24.13.3
-        version: 24.13.3
+        specifier: 26.6.12
+        version: 26.6.12
       typescript:
         specifier: 7.0.2
         version: 7.0.2
@@ -270,11 +270,11 @@ importers:
     dependencies:
       stripe:
         specifier: ^22.5.0
-        version: 22.5.0(@types/node@24.13.3)
+        version: 22.5.0(@types/node@26.6.12)
     devDependencies:
       '@types/node':
-        specifier: 24.13.3
-        version: 24.13.3
+        specifier: 26.6.12
+        version: 26.6.12
       typescript:
         specifier: 7.0.2
         version: 7.0.2
@@ -283,11 +283,11 @@ importers:
     dependencies:
       stripe:
         specifier: ^22.5.0
-        version: 22.5.0(@types/node@24.13.3)
+        version: 22.5.0(@types/node@26.6.12)
     devDependencies:
       '@types/node':
-        specifier: 24.13.3
-        version: 24.13.3
+        specifier: 26.6.12
+        version: 26.6.12
       typescript:
         specifier: 7.0.2
         version: 7.0.2
@@ -305,11 +305,11 @@ importers:
         version: 7.5.0
       stripe:
         specifier: ^22.5.0
-        version: 22.5.0(@types/node@24.13.3)
+        version: 22.5.0(@types/node@26.6.12)
     devDependencies:
       '@types/node':
-        specifier: 24.13.3
-        version: 24.13.3
+        specifier: 26.6.12
+        version: 26.6.12
       typescript:
         specifier: 7.0.2
         version: 7.0.2
@@ -321,8 +321,8 @@ importers:
         version: 0.117.1
     devDependencies:
       '@types/node':
-        specifier: 24.13.3
-        version: 24.13.3
+        specifier: 26.6.12
+        version: 26.6.12
       typescript:
         specifier: 7.0.2
         version: 7.0.2
@@ -334,11 +334,11 @@ importers:
         version: 7.5.0
       stripe:
         specifier: ^22.5.0
-        version: 22.5.0(@types/node@24.13.3)
+        version: 22.5.0(@types/node@26.6.12)
     devDependencies:
       '@types/node':
-        specifier: 24.13.3
-        version: 24.13.3
+        specifier: 26.6.12
+        version: 26.6.12
       typescript:
         specifier: 7.0.2
         version: 7.0.2
@@ -346,8 +346,8 @@ importers:
   scenarios/negative-controls/unrelated-providers:
     devDependencies:
       '@types/node':
-        specifier: 24.13.3
-        version: 24.13.3
+        specifier: 26.6.12
+        version: 26.6.12
       typescript:
         specifier: 7.0.2
         version: 7.0.2
@@ -485,8 +485,8 @@ packages:
     resolution: {integrity: sha512-/0c72BUgzzVkVTlsw5uBn8x3waTdVJ/PZGfQ6jY1eu6K7olUPf4d9lgDPA9/0sIdsR8j7o3QIG8fOCO6ItcL7A==}
     engines: {node: '>=12.16'}
 
-  '@types/node@24.13.3':
-    resolution: {integrity: sha512-Dh8vAsV36ig5wa9OX4pXvMc9D3Veibfw2wix0CUwYODLD8nkj9UsLjASr49nPg+2eKzxhBV+v7L8pXvT4e639Q==}
+  '@types/node@26.6.12':
+    resolution: {integrity: sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg==}
 
   '@typescript/typescript-aix-ppc64@7.0.2':
     resolution: {integrity: sha512-MTKKkWB7p/0E9xi1d1tHtZ5PiLkGEMIq88pK2CubZjOsLtYTLqhgIgi6zepFa+9GHZ6h05NMCkQxGKiPXMxXtQ==}
@@ -666,8 +666,8 @@ packages:
     engines: {node: '>=16.20.0'}
     hasBin: true
 
-  undici-types@7.18.2:
-    resolution: {integrity: sha512-AsuCzffGHJybSaRrmr5eHr81mwJU3kjw6M+uprWvCXiNeN9SOGwQ3Jn8jb8m3Z6izVgknn1R0FTCEAP2QrLY/w==}
+  undici-types@8.9.0:
+    resolution: {integrity: sha512-KTDyRTYX8sWmKXAikPHHSyc63CRPETMctyjKFupcC6OBLXT3xsN0e9aF7m+mIXutFWpUXuedtowG7iLOzp0kQg==}
 
   universal-user-agent@7.0.3:
     resolution: {integrity: sha512-TmnEAEAsBJVZM/AADELsK76llnwcf9vMKuPz8JflO1frO8Lchitr0fNaN9d+Ap0BjKtqWqd/J17qeDnXh8CL2A==}
@@ -789,9 +789,9 @@ snapshots:
 
   '@stripe/stripe-js@9.13.0': {}
 
-  '@types/node@24.13.3':
+  '@types/node@26.6.12':
     dependencies:
-      undici-types: 7.18.2
+      undici-types: 8.9.0
 
   '@typescript/typescript-aix-ppc64@7.0.2':
     optional: true
@@ -873,9 +873,9 @@ snapshots:
       '@stablelib/base64': 1.0.1
       fast-sha256: 1.3.0
 
-  stripe@22.5.0(@types/node@24.13.3):
+  stripe@22.5.0(@types/node@26.6.12):
     optionalDependencies:
-      '@types/node': 24.13.3
+      '@types/node': 26.6.12
 
   ts-algebra@2.0.0: {}
 
@@ -902,6 +902,6 @@ snapshots:
       '@typescript/typescript-win32-arm64': 7.0.2
       '@typescript/typescript-win32-x64': 7.0.2
 
-  undici-types@7.18.2: {}
+  undici-types@8.9.0: {}
 
   universal-user-agent@7.0.3: {}
